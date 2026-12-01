@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROT = Path(__file__).resolve().parent.parent
 DATA = ROT / "js" / "data.js"
-VERSJON = "6"  # øk når css/js endres, så nettlesere henter nye filer
+VERSJON = "7"  # øk når css/js endres, så nettlesere henter nye filer
 DELINGSBILDE = {"src": "del.png", "w": 1200, "h": 630}
 LOGO = "logo.png"
 LAT = ' loading="lazy"'
@@ -112,10 +112,9 @@ def hode(D, url, *, tittel, beskrivelse, sti, bilde=None, og_type="website", jso
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/stil.css?v={VERSJON}">
 <script>try{{var t=localStorage.getItem("randfals-tema");if(t)document.documentElement.dataset.tema=t}}catch(e){{}}</script>
-<script>try{{if(!sessionStorage.getItem("randfals-besok"))document.documentElement.classList.add("laster")}}catch(e){{}}</script>{ld}
+<!-- Lasteanimasjon (js/laster.js) er slått av. Slå på igjen: se README «Lasteside». -->{ld}
 </head>
-<body data-side="{side}"{f' data-slug="{e(slug)}"' if slug else ""}>
-<script src="js/laster.js?v={VERSJON}"></script>"""
+<body data-side="{side}"{f' data-slug="{e(slug)}"' if slug else ""}>"""
 
 
 def fot():

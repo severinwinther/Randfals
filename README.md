@@ -88,7 +88,7 @@ Den kjøres automatisk av `importer.py`, Instagram-utkastene og GitHub (Actions 
 Logo, egen font (Randfals Modul), e-postmaler, visittkort, mønstre og animasjon ligger i `profil/` — se `profil/README.md`. Mappen er ikke lenket fra siden.
 
 - **Tekstlogo** (RANDFALS + firkant) i menyen og på Om-siden. **Symbollogo** (R) som favicon.
-- **Lasteside** (`js/laster.js`): første gang siden åpnes i en fane, uansett hvilken side, bygges RANDFALS av ruter på tilfeldige steder. Varer alltid 5 sekunder. Lengden endres med `VARIGHET` øverst i filen.
+- **Lasteside** (`js/laster.js`): **slått av** for nå. Filen ligger der fortsatt. Slå på igjen ved å legge tilbake de to linjene for `laster` i `head()` i `verktoy/seo.py` og kjøre den.
 
 ## Design-justeringer (i `css/stil.css`, øverst)
 
