@@ -1,0 +1,92 @@
+{
+  "slug": "pausebord-sa-steinskulptur",
+  "tittel": "Pausebord",
+  "undertittel": "Sa steinskulptur",
+  "kategori": "Pausebord",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/pausebord-sa-steinskulptur/01.jpg",
+    "w": 1507,
+    "h": 2000,
+    "alt": "Pausebord"
+  },
+  "tekst": [
+    "En 500kg tung marmorplate plassert på en solid granittbase. Platen ligger intensjonelt på skrå med tanke på to ansatte, en kort og en lang, som har jobbet her i over 30 år. Rundt bordet ligger skiferplater. Et lunsjsted som gir mening 100 år fra nå. Eller kanskje ikke."
+  ],
+  "fakta": {
+    "Kunde": "Sa steinskulptur"
+  },
+  "bilder": [
+    {
+      "src": "img/pausebord-sa-steinskulptur/02.jpg",
+      "w": 1749,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/pausebord-sa-steinskulptur/03.jpg",
+      "w": 1749,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/pausebord-sa-steinskulptur/04.jpg",
+      "w": 1507,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/pausebord-sa-steinskulptur/05.jpg",
+      "w": 1507,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/pausebord-sa-steinskulptur/06.mp4",
+      "plakat": "img/pausebord-sa-steinskulptur/06-plakat.jpg",
+      "w": 720,
+      "h": 956,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/pausebord-sa-steinskulptur/07.jpg",
+      "w": 1507,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/pausebord-sa-steinskulptur/08.mp4",
+      "plakat": "img/pausebord-sa-steinskulptur/08-plakat.jpg",
+      "w": 720,
+      "h": 956,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/pausebord-sa-steinskulptur/09.mp4",
+      "plakat": "img/pausebord-sa-steinskulptur/09-plakat.jpg",
+      "w": 716,
+      "h": 818,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/pausebord-sa-steinskulptur/10.jpg",
+      "w": 1270,
+      "h": 1452,
+      "alt": "",
+      "format": "smal"
+    }
+  ],
+  "kilde": "2026_OSLO_PAUSEBORD_SA STEINSKULPTUR"
+}

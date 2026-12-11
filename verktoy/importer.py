@@ -13,7 +13,11 @@ I hver mappe (undermapper leses også):
   PDF       -> hver side blir et bilde
   TXT       -> prosjekttekst (tom linje = nytt avsnitt)
 
-Skriver img/<slug>/ og js/data.js. Om-teksten, ingressen osv. i data.js beholdes.
+Skriver img/<slug>/, prosjekter/<mappenavn>/info.json og js/data.js.
+Om-teksten, ingressen osv. i data.js beholdes.
+
+Prosjektene ligger i prosjekter/<mappenavn>/info.json, én mappe per prosjekt,
+med samme navn som mappen på skrivebordet. js/data.js bygges fra dem.
 """
 import hashlib, json, re, shutil, subprocess, sys, tempfile, unicodedata
 from pathlib import Path
@@ -27,6 +31,7 @@ except ImportError:
 ROT = Path(__file__).resolve().parent.parent
 IMG = ROT / "img"
 DATA = ROT / "js" / "data.js"
+PROSJEKTER = ROT / "prosjekter"
 MAKS = 2000          # lengste side på bilder (px)
 KVALITET = 82
 BILDE = {".jpg", ".jpeg", ".png", ".webp", ".heic", ".tif", ".tiff"}
@@ -105,14 +110,69 @@ def naturlig(f):
     return [int(d) if d.isdigit() else d for d in re.split(r"(\d+)", f.name.lower())]
 
 
-def les_data():
+def les_datajs():
+    """js/data.js akkurat slik den ligger."""
     gammel = DATA.read_text(encoding="utf-8")
     hode = gammel[: gammel.index("window.RANDFALS")]
     data = json.loads(gammel[gammel.index("=", gammel.index("window.RANDFALS")) + 1:].strip().rstrip(";"))
     return hode, data
 
 
+def les_prosjektmapper():
+    """Prosjektene fra prosjekter/<mappenavn>/info.json, i rekkefølgen på siden. None hvis mappen ikke finnes."""
+    if not PROSJEKTER.is_dir():
+        return None
+    prosjekter, funnet = [], 0
+    for mappe in sorted(p for p in PROSJEKTER.iterdir() if p.is_dir()):
+        fil = mappe / "info.json"
+        if not fil.exists():
+            continue
+        funnet += 1
+        try:
+            p = json.loads(fil.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as feil:
+            print(f"Hopper over {mappe.name}: info.json er ugyldig ({feil})")
+            continue
+        if not p.get("slug") or not p.get("forside"):
+            continue  # ikke ferdig importert ennå (se scripts/generate_prosjekter.py)
+        p.setdefault("kilde", mappe.name)
+        prosjekter.append(p)
+    if not funnet:
+        return None  # tom mappe: bruk js/data.js
+    sorter(prosjekter)
+    return prosjekter
+
+
+def les_data():
+    """Om-tekst, ingress osv. fra js/data.js, prosjektene fra prosjekter/."""
+    hode, data = les_datajs()
+    fra_mapper = les_prosjektmapper()
+    if fra_mapper is not None:
+        data["prosjekter"] = fra_mapper
+    return hode, data
+
+
+def skriv_prosjektmapper(prosjekter):
+    """Skriver prosjekter/<mappenavn>/info.json for hvert prosjekt.
+    Mapper for prosjekter som ikke finnes lenger fjernes, men bare hvis de ikke inneholder andre filer."""
+    PROSJEKTER.mkdir(exist_ok=True)
+    navn = set()
+    for p in prosjekter:
+        mappe = PROSJEKTER / p["kilde"]
+        mappe.mkdir(exist_ok=True)
+        navn.add(mappe.name)
+        tekst = json.dumps(p, ensure_ascii=False, indent=2) + "\n"
+        fil = mappe / "info.json"
+        if not fil.exists() or fil.read_text(encoding="utf-8") != tekst:
+            fil.write_text(tekst, encoding="utf-8")
+    for mappe in PROSJEKTER.iterdir():
+        if mappe.is_dir() and mappe.name not in navn and [f.name for f in mappe.iterdir()] == ["info.json"]:
+            (mappe / "info.json").unlink()
+            mappe.rmdir()
+
+
 def skriv_data(hode, data):
+    skriv_prosjektmapper(data["prosjekter"])
     DATA.write_text(hode + "window.RANDFALS = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
     try:  # bygg sidene på nytt for søkemotorer (verktoy/seo.py)
         import seo

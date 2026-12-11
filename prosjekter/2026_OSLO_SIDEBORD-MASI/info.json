@@ -1,0 +1,81 @@
+{
+  "slug": "masi",
+  "tittel": "Masi",
+  "undertittel": "Sidebord",
+  "kategori": "Sidebord",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/masi/01.jpg",
+    "w": 1333,
+    "h": 2000,
+    "alt": "Masi"
+  },
+  "tekst": [
+    "Sidebord i polert tysk kalkstein og norsk masikvartsitt. Masi-steinen er kuttet og brutt av en større del, og platen og understellet er felt inn i hverandre."
+  ],
+  "fakta": {},
+  "bilder": [
+    {
+      "src": "img/masi/02.jpg",
+      "w": 1333,
+      "h": 2000,
+      "alt": "",
+      "format": "smal"
+    },
+    {
+      "src": "img/masi/03.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/masi/04.jpg",
+      "w": 1500,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/masi/05.jpg",
+      "w": 1500,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/masi/06.mp4",
+      "plakat": "img/masi/06-plakat.jpg",
+      "w": 1080,
+      "h": 1920,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/masi/07.jpg",
+      "w": 1333,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/masi/08.jpg",
+      "w": 1333,
+      "h": 2000,
+      "alt": "",
+      "format": "smal"
+    },
+    {
+      "type": "video",
+      "src": "img/masi/09.mp4",
+      "plakat": "img/masi/09-plakat.jpg",
+      "w": 1280,
+      "h": 720,
+      "alt": "",
+      "format": "smal"
+    }
+  ],
+  "kilde": "2026_OSLO_SIDEBORD-MASI"
+}

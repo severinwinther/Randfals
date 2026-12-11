@@ -1,0 +1,66 @@
+{
+  "slug": "portland",
+  "tittel": "Portland",
+  "undertittel": "Stuebord",
+  "kategori": "Stuebord",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/portland/01.jpg",
+    "w": 2000,
+    "h": 1333,
+    "alt": "Portland"
+  },
+  "tekst": [
+    "Portlandsstein, granitt, bronse",
+    "2026",
+    "Etter et år med steinarbeid og bronsestøping har vi samlet opp materialer av ulik kvalitet, form og opprinnelse.",
+    "Bordplaten er laget av portlandsstein, mens understellet består av bearbeidet granitt. Et løp fra støpingen av en bronseskulptur er brukt til å holde steinene sammen."
+  ],
+  "fakta": {},
+  "bilder": [
+    {
+      "src": "img/portland/02.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/portland/03.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/portland/04.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/portland/05.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/portland/06.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/portland/07.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    }
+  ],
+  "kilde": "2026_OSLO_STUEBORD-PORTLAND"
+}

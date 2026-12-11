@@ -1,0 +1,101 @@
+{
+  "slug": "vannstasjon-sa-steinskulptur",
+  "tittel": "Vannstasjon",
+  "undertittel": "Sa steinskulptur",
+  "kategori": "Vannstasjon",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/vannstasjon-sa-steinskulptur/01.jpg",
+    "w": 2000,
+    "h": 1333,
+    "alt": "Vannstasjon"
+  },
+  "tekst": [
+    "I mangel på en passende vask til Steinskulptur så vi oss nødt til å hogge en i stein – i god Reodor Felgen-stil. En steinsylinder med uthogde felt for kabel."
+  ],
+  "fakta": {
+    "Kunde": "Sa steinskulptur"
+  },
+  "bilder": [
+    {
+      "src": "img/vannstasjon-sa-steinskulptur/02.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/vannstasjon-sa-steinskulptur/03.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/vannstasjon-sa-steinskulptur/04.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/vannstasjon-sa-steinskulptur/05.jpg",
+      "w": 2000,
+      "h": 1339,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/vannstasjon-sa-steinskulptur/06.jpg",
+      "w": 2000,
+      "h": 1339,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/vannstasjon-sa-steinskulptur/07.mp4",
+      "plakat": "img/vannstasjon-sa-steinskulptur/07-plakat.jpg",
+      "w": 1072,
+      "h": 718,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/vannstasjon-sa-steinskulptur/08.mp4",
+      "plakat": "img/vannstasjon-sa-steinskulptur/08-plakat.jpg",
+      "w": 1072,
+      "h": 718,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/vannstasjon-sa-steinskulptur/09.mp4",
+      "plakat": "img/vannstasjon-sa-steinskulptur/09-plakat.jpg",
+      "w": 1072,
+      "h": 718,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "type": "video",
+      "src": "img/vannstasjon-sa-steinskulptur/10.mp4",
+      "plakat": "img/vannstasjon-sa-steinskulptur/10-plakat.jpg",
+      "w": 1072,
+      "h": 718,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/vannstasjon-sa-steinskulptur/11.jpg",
+      "w": 2000,
+      "h": 1339,
+      "alt": "",
+      "format": "halv"
+    }
+  ],
+  "kilde": "2026_OSLO_VANNSTASJON_SA STEINSKULPTUR"
+}

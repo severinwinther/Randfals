@@ -13,6 +13,17 @@ Sort/hvitt, STORE BOKSTAVER, horisontal prosjektstripe på forsiden og vertikal 
 | `om.html` | Om, tjenester, lenker og kontakt |
 | `404.html` | Feilside |
 
+## Prosjektmappene
+
+Hvert prosjekt ligger i `prosjekter/<mappenavn>/info.json`, med samme navn som mappen på skrivebordet (f.eks. `prosjekter/2026_OSLO_PAUSEBORD_SA STEINSKULPTUR/`). Bildene ligger fortsatt i `img/<slug>/`. **`js/data.js` bygges fra mappene**, så endre prosjekter i mappene eller fra AW-appen.
+
+- **Fra AW-appen:** nytt prosjekt eller nye bilder i et eksisterende. Bildene legges rett i prosjektmappen, og GitHub (Actions → **SEO**) importerer dem til `img/<slug>/` og bygger `js/data.js` og sidene.
+- **For hånd:** endre `info.json`, eller legg bilder i prosjektmappen og push. `tekst` kan være én tekst der hver linje blir et avsnitt.
+- `prosjekter/felt.json` bestemmer hvilke felt AW-appen spør om.
+- Kjøre lokalt: `python3 scripts/generate_prosjekter.py` (mappene → `js/data.js` og sidene). Endret du `js/data.js` direkte: `python3 scripts/generate_prosjekter.py --fra-datajs` oppdaterer mappene.
+
+Om-teksten, ingressen og resten av `js/data.js` ligger der som før.
+
 ## Importere prosjekter fra mapper
 
 Prosjektene hentes fra `RANDFALS.COM/Prosjekter` på skrivebordet med `verktoy/importer.py`:
@@ -58,12 +69,12 @@ Kjøre lokalt: `INSTAGRAM_TOKEN=... python3 verktoy/instagram.py --mapper /tmp/m
 
 ## Oppdatere innhold manuelt
 
-**All tekst og alle prosjekter ligger i `js/data.js`.** Du trenger ikke røre noe annet.
+**Prosjektene ligger i `prosjekter/`** (se over). Om-teksten og ingressen ligger i `js/data.js`.
 
 1. Legg bildene i `img/<prosjekt-slug>/` (f.eks. `img/kant/01.jpg`). Anbefalt: JPG, ca. 2000 px på lengste side, under 400 KB.
-2. Kopier en prosjektblokk i `data.js` og endre `slug`, `tittel`, `kategori`, `aar`, `sted`, `tekst` og `bilder`.
+2. Kopier en prosjektmappe i `prosjekter/` og endre `slug`, `tittel`, `kategori`, `aar`, `sted`, `tekst` og `bilder` i `info.json`.
 3. Bildeformat i galleriet: `full`, `halv` (to etter hverandre = par), `smal` eller `hoyre`.
-4. Rekkefølgen i `data.js` er rekkefølgen på siden.
+4. Rekkefølgen på siden: nyeste år først, så mappenavn.
 
 > Prosjektene er ekte (importert). Ingressen, om-teksten og e-postadressen er fortsatt plassholdere.
 
@@ -76,7 +87,7 @@ Kjøre lokalt: `INSTAGRAM_TOKEN=... python3 verktoy/instagram.py --mapper /tmp/m
 - strukturerte data (JSON-LD: organisasjon, prosjekter, brødsmuler), Open Graph for deling på sosiale medier
 - `sitemap.xml` (med bilder) og `robots.txt`
 
-Den kjøres automatisk av `importer.py`, Instagram-utkastene og GitHub (Actions → **SEO**) når `js/data.js` endres. Ikke rediger HTML-filene for hånd — endre `data.js`.
+Den kjøres automatisk av `importer.py`, Instagram-utkastene og GitHub (Actions → **SEO**) når `prosjekter/` eller `js/data.js` endres. Ikke rediger HTML-filene for hånd.
 
 - Alt-tekst på bilder: fyll inn `"alt"` i `data.js` for best resultat; tomme blir «Prosjekt, kunde — bilde N».
 - Egen tittel/beskrivelse for forsiden (valgfritt) i `data.js`: `"seo": {"tittel": "...", "beskrivelse": "..."}`.

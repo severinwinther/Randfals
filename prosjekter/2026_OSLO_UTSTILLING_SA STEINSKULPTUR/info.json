@@ -1,0 +1,72 @@
+{
+  "slug": "utstilling-sa-steinskulptur",
+  "tittel": "Utstilling",
+  "undertittel": "Sa steinskulptur",
+  "kategori": "Utstilling",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/utstilling-sa-steinskulptur/02.jpg",
+    "w": 2000,
+    "h": 1393,
+    "alt": "Utstilling"
+  },
+  "tekst": [
+    "Gravsteinsutstilling for SA Steinskulptur. Over 20 tonn med stein flyttet for hånd for å omorganisere og kuratere den nye utstillingen."
+  ],
+  "fakta": {
+    "Kunde": "Sa steinskulptur"
+  },
+  "bilder": [
+    {
+      "src": "img/utstilling-sa-steinskulptur/01.jpg",
+      "w": 890,
+      "h": 619,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/utstilling-sa-steinskulptur/03.jpg",
+      "w": 2000,
+      "h": 1393,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/utstilling-sa-steinskulptur/04.jpg",
+      "w": 2000,
+      "h": 1393,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/utstilling-sa-steinskulptur/05.jpg",
+      "w": 2000,
+      "h": 1393,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/utstilling-sa-steinskulptur/06.jpg",
+      "w": 2000,
+      "h": 1393,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/utstilling-sa-steinskulptur/07.jpg",
+      "w": 2000,
+      "h": 1393,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/utstilling-sa-steinskulptur/08.jpg",
+      "w": 2000,
+      "h": 1393,
+      "alt": "",
+      "format": "full"
+    }
+  ],
+  "kilde": "2026_OSLO_UTSTILLING_SA STEINSKULPTUR"
+}

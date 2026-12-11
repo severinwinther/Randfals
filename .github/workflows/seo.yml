@@ -1,5 +1,7 @@
-# RANDFALS — bygger sidene for søkemotorer (verktoy/seo.py) når innholdet endres.
-# Endrer du js/data.js direkte på GitHub, oppdateres prosjektsider, sitemap.xml osv. automatisk.
+# RANDFALS — bygger js/data.js og sidene for søkemotorer når innholdet endres.
+# Endrer du noe i prosjekter/ (for eksempel fra AW-appen), importeres nye bilder og
+# js/data.js bygges fra mappene. Endrer du js/data.js direkte, oppdateres mappene.
+# Deretter bygger verktoy/seo.py prosjektsider, sitemap.xml osv.
 name: SEO
 
 on:
@@ -7,7 +9,10 @@ on:
     branches: [main]
     paths:
       - js/data.js
+      - prosjekter/**
       - verktoy/seo.py
+      - verktoy/importer.py
+      - scripts/generate_prosjekter.py
       - CNAME
   workflow_dispatch:
 
@@ -30,12 +35,26 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Installer verktøy
+        run: |
+          sudo apt-get install -y poppler-utils ffmpeg
+          pip install pillow pillow-heif
+
+      - name: Bygg js/data.js fra prosjektmappene (eller motsatt)
+        run: |
+          ENDRET=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null || echo "prosjekter/")
+          if echo "$ENDRET" | grep -q '^prosjekter/' || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/generate_prosjekter.py
+          elif echo "$ENDRET" | grep -q '^js/data.js$'; then
+            python3 scripts/generate_prosjekter.py --fra-datajs
+          fi
+
       - name: Bygg sider, sitemap og robots.txt
         run: python3 verktoy/seo.py
 
       - name: Lagre endringer
         run: |
-          git add -A prosjekt *.html sitemap.xml robots.txt
+          git add -A prosjekter img js/data.js prosjekt *.html sitemap.xml robots.txt
           if git diff --cached --quiet; then
             echo "Ingen endringer."
           else
