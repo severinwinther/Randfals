@@ -162,7 +162,7 @@ window.RANDFALS = {
       "aar": 2026,
       "sted": "Oslo",
       "forside": {
-        "src": "img/hoggeplasser-sa-steinskulptur/01.jpg",
+        "src": "img/hoggeplasser-sa-steinskulptur/02.jpg",
         "w": 1500,
         "h": 2000,
         "alt": "Hoggeplasser"
@@ -173,7 +173,7 @@ window.RANDFALS = {
       "fakta": {},
       "bilder": [
         {
-          "src": "img/hoggeplasser-sa-steinskulptur/02.jpg",
+          "src": "img/hoggeplasser-sa-steinskulptur/03.jpg",
           "w": 1500,
           "h": 2000,
           "alt": "",

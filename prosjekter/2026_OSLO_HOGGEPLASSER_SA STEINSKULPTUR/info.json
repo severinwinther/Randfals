@@ -11,8 +11,18 @@
     "h": 2000,
     "alt": "Hoggeplasser"
   },
-  "tekst": "Hoggeplasser for SA Steinskulptur, delt inn av stillasstruktur, dekket av blikkplater og holdt nede av wire. Strukturen gir fleksibel bruk etter behov og kan lukkes, åpnes, utvides og fjernes.",
+  "tekst": [
+    "Hoggeplasser for SA Steinskulptur, delt inn av stillasstruktur, dekket av blikkplater og holdt nede av wire. Strukturen gir fleksibel bruk etter behov og kan lukkes, åpnes, utvides og fjernes."
+  ],
   "fakta": {},
-  "bilder": [],
+  "bilder": [
+    {
+      "src": "img/hoggeplasser-sa-steinskulptur/03.jpg",
+      "w": 1500,
+      "h": 2000,
+      "alt": "",
+      "format": "smal"
+    }
+  ],
   "kilde": "2026_OSLO_HOGGEPLASSER_SA STEINSKULPTUR"
 }
