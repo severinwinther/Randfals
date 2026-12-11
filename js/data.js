@@ -155,6 +155,34 @@ window.RANDFALS = {
       "kilde": "2026_OSLO_HOGGEBORD_VIGELANDSMUSEET"
     },
     {
+      "slug": "hoggeplasser-sa-steinskulptur",
+      "tittel": "Hoggeplasser",
+      "undertittel": "SA Steinskulptur",
+      "kategori": "Hoggeplasser",
+      "aar": 2026,
+      "sted": "Oslo",
+      "forside": {
+        "src": "img/hoggeplasser-sa-steinskulptur/01.jpg",
+        "w": 1500,
+        "h": 2000,
+        "alt": "Hoggeplasser"
+      },
+      "tekst": [
+        "Hoggeplasser for SA Steinskulptur, delt inn av stillasstruktur, dekket av blikkplater og holdt nede av wire. Strukturen gir fleksibel bruk etter behov og kan lukkes, åpnes, utvides og fjernes."
+      ],
+      "fakta": {},
+      "bilder": [
+        {
+          "src": "img/hoggeplasser-sa-steinskulptur/02.jpg",
+          "w": 1500,
+          "h": 2000,
+          "alt": "",
+          "format": "smal"
+        }
+      ],
+      "kilde": "2026_OSLO_HOGGEPLASSER_SA STEINSKULPTUR"
+    },
+    {
       "slug": "pausebord-sa-steinskulptur",
       "tittel": "Pausebord",
       "undertittel": "Sa steinskulptur",
