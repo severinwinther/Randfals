@@ -1,0 +1,14 @@
+# Rekkefølgen prosjektene vises i på nettsiden (Index-listen og «Neste prosjekt»).
+# Ett mappenavn per linje. Flytt linjer opp eller ned for å endre rekkefølgen.
+# Nye prosjekter som ikke står her, havner der de ellers ville stått (nyeste år først, så alfabetisk).
+# Stripen på forsiden stokkes tilfeldig ved hver lasting og følger ikke denne lista.
+2026_OSLO_GJENBRUKSKJØKKEN_SA STEINSKULPTUR
+2026_OSLO_HOGGEBORD_VIGELANDSMUSEET
+2026_OSLO_PAUSEBORD_SA STEINSKULPTUR
+2026_OSLO_SIDEBORD-MASI
+2026_OSLO_STUEBORD-PORTLAND
+2026_OSLO_TAK_SA STEINSKULPTUR
+2026_OSLO_UTSTILLING_SA STEINSKULPTUR
+2026_OSLO_HOGGEPLASSER_SA STEINSKULPTUR
+2026_OSLO_VANNSTASJON_SA STEINSKULPTUR
+2026_OSLO_VERKSTED_SA STEINSKULPTUR

@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROT = Path(__file__).resolve().parent.parent
 DATA = ROT / "js" / "data.js"
-VERSJON = "7"  # øk når css/js endres, så nettlesere henter nye filer
+VERSJON = "8"  # øk når css/js endres, så nettlesere henter nye filer
 DELINGSBILDE = {"src": "del.png", "w": 1200, "h": 630}
 LOGO = "logo.png"
 LAT = ' loading="lazy"'

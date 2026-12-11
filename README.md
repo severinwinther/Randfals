@@ -38,6 +38,11 @@ python3 verktoy/importer.py "<sti>/RANDFALS.COM/Prosjekter"
 - `.txt` blir prosjekttekst (tom linje = nytt avsnitt).
 - Om-teksten og ingressen i `data.js` røres ikke.
 
+### Rekkefølge
+
+- `prosjekter/rekkefolge.txt` bestemmer rekkefølgen i Index-listen og for «Neste prosjekt»: ett mappenavn per linje. Nye prosjekter som ikke står der, havner der de ellers ville stått (nyeste år først, så alfabetisk).
+- Stripen på forsiden stokkes tilfeldig ved hver lasting, men slik at stående og liggende forsidebilder veksler så jevnt som mulig.
+
 ## Instagram → utkast (automatisk)
 
 Hver morgen (ca. kl. 07) sjekker GitHub Instagram-kontoen for nye innlegg. Finner den noe, lager den et **utkast** (pull request) med prosjektene ferdig lagt inn. Ingenting publiseres før du trykker **Merge** på utkastet.

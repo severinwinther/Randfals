@@ -77,6 +77,32 @@
   });
 
   /* ---------- forside ---------- */
+  // Ny tilfeldig rekkefølge i stripen ved hver lasting. Av mange tilfeldige forslag
+  // velges ett der stående og liggende forsidebilder veksler mest mulig.
+  function stokk(liste) {
+    const staaende = (p) => (p.forside?.h || 1) > (p.forside?.w || 1);
+    const bland = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    // poeng = summen av (lengde på hver rekke med samme retning)², rundt hele stripen
+    // (den går i loop): lange rekker straffes hardt, så stående fordeles jevnt
+    const like = (a) => {
+      const n = a.length; if (n < 2) return 0;
+      let start = 0; while (start < n && staaende(a[start]) === staaende(a[(start + n - 1) % n])) start++;
+      if (start === n) return n * n;
+      let poeng = 0, lengde = 0, forrige = null;
+      for (let k = 0; k < n; k++) {
+        const s = staaende(a[(start + k) % n]);
+        if (s === forrige) lengde++; else { poeng += lengde * lengde; lengde = 1; forrige = s; }
+      }
+      return poeng + lengde * lengde;
+    };
+    let best = bland(liste), bestPoeng = like(best);
+    for (let k = 0; k < 400; k++) {
+      const forslag = bland(liste), poeng = like(forslag);
+      if (poeng < bestPoeng) { best = forslag; bestPoeng = poeng; }
+    }
+    return best;
+  }
+
   function hjem() {
     const grov = matchMedia("(pointer: coarse)").matches;
     const kort = (p, skjult) => `
@@ -84,7 +110,8 @@
         ${bilde(p.forside, { lat: false, alt: skjult ? "" : altFor(p, p.forside) })}
         <span class="bt"><b>${esc(p.tittel)}</b><br>${esc(p.undertittel || p.kategori)}</span>
       </a>`;
-    const sett = (skjult) => D.prosjekter.map((p) => kort(p, skjult)).join("");
+    const rekke = stokk(D.prosjekter);
+    const sett = (skjult) => rekke.map((p) => kort(p, skjult)).join("");
 
     app.innerHTML = `
       ${nav()}

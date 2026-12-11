@@ -258,9 +258,27 @@ def bygg_prosjekt(mappe):
     }
 
 
+def les_rekkefolge():
+    """prosjekter/rekkefolge.txt: ett mappenavn per linje, i ønsket rekkefølge. # = kommentar."""
+    fil = ROT / "prosjekter" / "rekkefolge.txt"
+    if not fil.exists():
+        return []
+    return [l.strip() for l in fil.read_text(encoding="utf-8").splitlines() if l.strip() and not l.strip().startswith("#")]
+
+
 def sorter(prosjekter):
-    # nyeste år først, ellers mappenavn
+    # standard: nyeste år først, ellers mappenavn
     prosjekter.sort(key=lambda p: (-int(p["aar"]) if str(p["aar"]).isdigit() else 0, p["kilde"]))
+    # prosjekter som står i rekkefolge.txt bytter plass seg imellom slik fila sier;
+    # nye prosjekter som ikke står der beholder standardplassen sin
+    liste = les_rekkefolge()
+    if not liste:
+        return
+    plass = {navn: i for i, navn in enumerate(liste)}
+    plasser = [i for i, p in enumerate(prosjekter) if p.get("kilde") in plass]
+    oppfort = sorted((prosjekter[i] for i in plasser), key=lambda p: plass[p["kilde"]])
+    for i, p in zip(plasser, oppfort):
+        prosjekter[i] = p
 
 
 def importer(kildemappe):
