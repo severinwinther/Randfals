@@ -1,0 +1,38 @@
+{
+  "beskrivelse": "Feltene AW-appen spør om når du legger til et prosjekt. De tilsvarer det som vises på randfals.com.",
+  "mappe": "{aar}_{sted}_{tittel}_{undertittel}",
+  "store_bokstaver": true,
+  "felt": [
+    {
+      "k": "tittel",
+      "label": "Tittel",
+      "req": true,
+      "ph": "Pausebord"
+    },
+    {
+      "k": "undertittel",
+      "label": "Undertittel (kunde)",
+      "ph": "Sa steinskulptur"
+    },
+    {
+      "k": "kategori",
+      "label": "Kategori",
+      "ph": "Pausebord"
+    },
+    {
+      "k": "aar",
+      "label": "År",
+      "type": "number"
+    },
+    {
+      "k": "sted",
+      "label": "Sted",
+      "ph": "Oslo"
+    },
+    {
+      "k": "tekst",
+      "label": "Tekst (hver linje blir et avsnitt)",
+      "type": "textarea"
+    }
+  ]
+}

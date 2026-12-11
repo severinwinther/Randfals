@@ -1,0 +1,61 @@
+{
+  "slug": "gjenbrukskjokken-sa-steinskulptur",
+  "tittel": "Gjenbrukskjøkken",
+  "undertittel": "Sa steinskulptur",
+  "kategori": "Gjenbrukskjøkken",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/gjenbrukskjokken-sa-steinskulptur/01.jpg",
+    "w": 1025,
+    "h": 683,
+    "alt": "Gjenbrukskjøkken"
+  },
+  "tekst": [
+    "Kjøkken for Steinskulptur",
+    "Gjennom kontakt med ombygg.no & Oslobygg (vibyggeroslo )fikk vi mulighet til å overta ett kjøkken og gi det et nytt liv på verkstedet.",
+    "Den opprinnelige innredningen er demontert, tilpasset og bygget om til en enklere og mer åpen løsning. Overskuddsmarmor fra verkstedet er brukt som steinplate og integrert som en del av kjøkkenet.",
+    "Rommet brukes i forbindelse med kurs og arbeid ved Steinskulptur. Materialene og detaljene er derfor valgt med tanke på et miljø der støv, stein og hard bruk er en del av hverdagen."
+  ],
+  "fakta": {
+    "Kunde": "Sa steinskulptur"
+  },
+  "bilder": [
+    {
+      "src": "img/gjenbrukskjokken-sa-steinskulptur/02.jpg",
+      "w": 1025,
+      "h": 683,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/gjenbrukskjokken-sa-steinskulptur/03.jpg",
+      "w": 905,
+      "h": 517,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/gjenbrukskjokken-sa-steinskulptur/04.jpg",
+      "w": 1209,
+      "h": 798,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/gjenbrukskjokken-sa-steinskulptur/05.jpg",
+      "w": 1227,
+      "h": 809,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/gjenbrukskjokken-sa-steinskulptur/06.jpg",
+      "w": 1536,
+      "h": 1152,
+      "alt": "",
+      "format": "full"
+    }
+  ],
+  "kilde": "2026_OSLO_GJENBRUKSKJØKKEN_SA STEINSKULPTUR"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "verksted-sa-steinskulptur",
+  "tittel": "Verksted",
+  "undertittel": "Sa steinskulptur",
+  "kategori": "Verksted",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/verksted-sa-steinskulptur/01.jpg",
+    "w": 2000,
+    "h": 1333,
+    "alt": "Verksted"
+  },
+  "tekst": [
+    "Verktøytavle for bearbeiding av Stein og treverk"
+  ],
+  "fakta": {
+    "Kunde": "Sa steinskulptur"
+  },
+  "bilder": [
+    {
+      "src": "img/verksted-sa-steinskulptur/02.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/verksted-sa-steinskulptur/03.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/verksted-sa-steinskulptur/04.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/verksted-sa-steinskulptur/05.jpg",
+      "w": 2000,
+      "h": 1333,
+      "alt": "",
+      "format": "full"
+    }
+  ],
+  "kilde": "2026_OSLO_VERKSTED_SA STEINSKULPTUR"
+}

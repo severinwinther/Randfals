@@ -1,0 +1,52 @@
+{
+  "slug": "hoggebord-vigelandsmuseet",
+  "tittel": "Hoggebord",
+  "undertittel": "Vigelandsmuseet",
+  "kategori": "Hoggebord",
+  "aar": 2026,
+  "sted": "Oslo",
+  "forside": {
+    "src": "img/hoggebord-vigelandsmuseet/01.jpg",
+    "w": 2000,
+    "h": 2000,
+    "alt": "Hoggebord"
+  },
+  "tekst": [
+    "Vi har fått lage benker til Vigeland-museet @vigelandmuseet , som skal brukes i et innføringskurs i steinhogging for ungdom.",
+    "Gøy å få bidra til å gi flere unge et første møte med håndverket. Gjennom @steinskulptur og kursholder @joelartcorreia"
+  ],
+  "fakta": {
+    "Kunde": "Vigelandsmuseet"
+  },
+  "bilder": [
+    {
+      "src": "img/hoggebord-vigelandsmuseet/02.jpg",
+      "w": 2000,
+      "h": 2000,
+      "alt": "",
+      "format": "full"
+    },
+    {
+      "src": "img/hoggebord-vigelandsmuseet/03.jpg",
+      "w": 2000,
+      "h": 2000,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/hoggebord-vigelandsmuseet/04.jpg",
+      "w": 1290,
+      "h": 1289,
+      "alt": "",
+      "format": "halv"
+    },
+    {
+      "src": "img/hoggebord-vigelandsmuseet/05.jpg",
+      "w": 1290,
+      "h": 1289,
+      "alt": "",
+      "format": "smal"
+    }
+  ],
+  "kilde": "2026_OSLO_HOGGEBORD_VIGELANDSMUSEET"
+}

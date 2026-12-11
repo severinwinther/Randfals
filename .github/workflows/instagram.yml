@@ -73,6 +73,7 @@ jobs:
           delete-branch: true
           add-paths: |
             img
+            prosjekter
             js/data.js
             prosjekt
             "*.html"
