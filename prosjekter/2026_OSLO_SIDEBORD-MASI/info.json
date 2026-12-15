@@ -77,5 +77,8 @@
       "format": "smal"
     }
   ],
-  "kilde": "2026_OSLO_SIDEBORD-MASI"
+  "kilde": "2026_OSLO_SIDEBORD-MASI",
+  "butikk": "ja",
+  "pris": 28280,
+  "salgsstatus": "Tilgjengelig"
 }

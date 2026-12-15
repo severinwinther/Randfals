@@ -62,5 +62,8 @@
       "format": "halv"
     }
   ],
-  "kilde": "2026_OSLO_STUEBORD-PORTLAND"
+  "kilde": "2026_OSLO_STUEBORD-PORTLAND",
+  "butikk": "ja",
+  "pris": 42420,
+  "salgsstatus": "Tilgjengelig"
 }

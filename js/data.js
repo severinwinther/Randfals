@@ -325,7 +325,10 @@ window.RANDFALS = {
           "format": "smal"
         }
       ],
-      "kilde": "2026_OSLO_SIDEBORD-MASI"
+      "kilde": "2026_OSLO_SIDEBORD-MASI",
+      "butikk": "ja",
+      "pris": 28280,
+      "salgsstatus": "Tilgjengelig"
     },
     {
       "slug": "portland",
@@ -391,7 +394,10 @@ window.RANDFALS = {
           "format": "halv"
         }
       ],
-      "kilde": "2026_OSLO_STUEBORD-PORTLAND"
+      "kilde": "2026_OSLO_STUEBORD-PORTLAND",
+      "butikk": "ja",
+      "pris": 42420,
+      "salgsstatus": "Tilgjengelig"
     },
     {
       "slug": "tak-sa-steinskulptur",

@@ -1,5 +1,5 @@
 {
-  "beskrivelse": "Feltene AW-appen spør om når du legger til et prosjekt. De tilsvarer det som vises på randfals.com.",
+  "beskrivelse": "Feltene AW-appen spør om når du legger til et prosjekt. De tilsvarer det som vises på randfals.com. Feltene med \"hvis\" vises bare når «I butikken» er Ja.",
   "mappe": "{aar}_{sted}_{tittel}_{undertittel}",
   "store_bokstaver": true,
   "felt": [
@@ -33,6 +33,74 @@
       "k": "tekst",
       "label": "Tekst (hver linje blir et avsnitt)",
       "type": "textarea"
+    },
+    {
+      "k": "butikk",
+      "label": "I butikken",
+      "type": "select",
+      "opts": [
+        [
+          "",
+          "Nei, bare prosjekt"
+        ],
+        [
+          "ja",
+          "Ja, selges også som produkt"
+        ]
+      ]
+    },
+    {
+      "k": "pris",
+      "label": "Pris (kr)",
+      "type": "number",
+      "half": true,
+      "ph": "28280",
+      "hvis": {
+        "k": "butikk",
+        "er": "ja"
+      }
+    },
+    {
+      "k": "salgsstatus",
+      "label": "Status",
+      "type": "select",
+      "half": true,
+      "opts": [
+        "Tilgjengelig",
+        "På bestilling",
+        "Solgt"
+      ],
+      "hvis": {
+        "k": "butikk",
+        "er": "ja"
+      }
+    },
+    {
+      "k": "mal",
+      "label": "Mål",
+      "ph": "B 110 × D 45 × H 50 cm",
+      "hvis": {
+        "k": "butikk",
+        "er": "ja"
+      }
+    },
+    {
+      "k": "materiale",
+      "label": "Materiale",
+      "ph": "Polert kalkstein, masikvartsitt",
+      "hvis": {
+        "k": "butikk",
+        "er": "ja"
+      }
+    },
+    {
+      "k": "utgave",
+      "label": "Utgave",
+      "ph": "Unikat / 1 av 3 / Lages på bestilling",
+      "hvis": {
+        "k": "butikk",
+        "er": "ja"
+      }
     }
   ]
 }

@@ -20,6 +20,7 @@ Hvert prosjekt ligger i `prosjekter/<mappenavn>/info.json`, med samme navn som m
 - **Fra AW-appen:** nytt prosjekt eller nye bilder i et eksisterende. Bildene legges rett i prosjektmappen, og GitHub (Actions → **SEO**) importerer dem til `img/<slug>/` og bygger `js/data.js` og sidene.
 - **For hånd:** endre `info.json`, eller legg bilder i prosjektmappen og push. `tekst` kan være én tekst der hver linje blir et avsnitt.
 - `prosjekter/felt.json` bestemmer hvilke felt AW-appen spør om.
+- **Produkt i butikken:** velg «I butikken: Ja» i AW-appen. Da vises feltene pris, status (Tilgjengelig / På bestilling / Solgt), mål, materiale og utgave. De lagres i `info.json` som `butikk`, `pris`, `salgsstatus`, `mal`, `materiale` og `utgave`.
 - Kjøre lokalt: `python3 scripts/generate_prosjekter.py` (mappene → `js/data.js` og sidene). Endret du `js/data.js` direkte: `python3 scripts/generate_prosjekter.py --fra-datajs` oppdaterer mappene.
 
 Om-teksten, ingressen og resten av `js/data.js` ligger der som før.
